@@ -2,7 +2,7 @@ A diagram showing how design tokens are created and distributed for [Spectrum](h
 
 ```mermaid
 flowchart TD
-    A[Figma] -->|Tokens Studio Plugin| B[<a href='https://github.com/adobe/spectrum-tokens-studio-data' target='_blank'>Tokens Studio Data Git Repo</a>]
+    A[<a href='https://figma.com' target='_blank'>Figma</a>] -->|Tokens Studio Plugin| B[<a href='https://github.com/adobe/spectrum-tokens-studio-data' target='_blank'>Tokens Studio Data Git Repo</a>]
     B -->|Automated Pull Request| C[<a href='https://github.com/adobe/spectrum-tokens' target='_blank'>Spectrum Tokens Git Repo</a>]
     C -->D[<a href='https://www.npmjs.com/package/@adobe/spectrum-tokens' target='_blank'>NPM Package</a>]
     D -->E[iOS]
