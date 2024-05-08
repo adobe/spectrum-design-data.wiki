@@ -9,6 +9,7 @@ config:
     primaryColor: "#F8F8F8"
     primaryTextColor: "#222222"
     primaryBorderColor: "#B1B1B1"
+    lineColor: "#B1B1B1"
 ---
 
 flowchart TD
@@ -30,19 +31,22 @@ flowchart TD
     spectrumCSS --> spectrumWebComponents
     spectrumTokensNPM -->drover
     figma -->|Design Sync Meetings|reactSpectrum
+
+linkStyle default stroke-width:1px
 ```
 
 The work with Spectrum 2 is slightly different.
 
 ```mermaid
 ---
-title: Spectrum 2 Tokens Workflow
+title: Spectrum Tokens Workflow
 config:
   theme: base
   themeVariables:
     primaryColor: "#F8F8F8"
     primaryTextColor: "#222222"
     primaryBorderColor: "#B1B1B1"
+    lineColor: "#B1B1B1"
 ---
 
 flowchart TD
@@ -66,4 +70,6 @@ flowchart TD
     spectrumTokensNPM --> drover
     spectrumTokensNPM --> reactSpectrum
     spectrumTokensNPM --> spectrumQt
+
+linkStyle default stroke-width:1px
 ```
