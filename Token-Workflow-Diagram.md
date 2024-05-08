@@ -57,7 +57,7 @@ flowchart TD
     drover("Drover (internal)")
     reactSpectrum(<a style='color: #35;0265DC;' href='https://react-spectrum.adobe.com/react-spectrum/'>React Spectrum</a>)
     spectrumWebComponents(<a style='color: #35;0265DC;' href='https://opensource.adobe.com/spectrum-web-components/'>Spectrum Web Components)
-    spectrumQt("Qt (private)")
+    spectrumQt("Qt (internal)")
     
     figma -->|"<a style='color: #35;0265DC;' href='https://tokens.studio/'>Tokens Studio Plugin</a>"| tokenStudio
     tokenStudio -->|Automated Pull Request| spectrumTokens
