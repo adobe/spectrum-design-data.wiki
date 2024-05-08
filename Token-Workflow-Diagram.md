@@ -1,16 +1,15 @@
 A diagram showing how design tokens are created and distributed for [Spectrum](https://spectrum.adobe.com), Adobe's design system.
 
 ```mermaid
-%%{
-  init: {
-    'theme': 'base',
-    'themeVariables': {
-      'primaryColor': '#F8F8F8',
-      'primaryTextColor': '#222222',
-      'primaryBorderColor': '#B1B1B1'
-    }
-  }
-}%%
+---
+title: Spectrum Tokens Workflow
+config:
+  theme: base
+  themeVariables:
+    primaryColor: "#F8F8F8"
+    primaryTextColor: "#222222"
+    primaryBorderColor: "#B1B1B1"
+---
 
 flowchart TD
     figma("<a style='color: #35;0265DC;' href='https://figma.com'>Figma</a>")
@@ -36,16 +35,15 @@ flowchart TD
 The work with Spectrum 2 is slightly different.
 
 ```mermaid
-%%{
-  init: {
-    'theme': 'base',
-    'themeVariables': {
-      'primaryColor': '#F8F8F8',
-      'primaryTextColor': '#222222',
-      'primaryBorderColor': '#B1B1B1'
-    }
-  }
-}%%
+---
+title: Spectrum 2 Tokens Workflow
+config:
+  theme: base
+  themeVariables:
+    primaryColor: "#F8F8F8"
+    primaryTextColor: "#222222"
+    primaryBorderColor: "#B1B1B1"
+---
 
 flowchart TD
     figma("<a style='color: #35;0265DC;' href='https://figma.com'>Figma</a>")
