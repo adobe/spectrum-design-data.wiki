@@ -4,8 +4,11 @@ Design tokens primarily use a name (often dash delimited strings) to provide con
 
 * Harder to validate
 * A string provides too much freedom
-  * Can make it harder to decide what to name tokens
-  * It can make it harder to onboard new designers and developers, both on the design system team and on the products
+  * Pros:
+    * It's allowed us to move quickly
+  * Cons:
+    * Can make it harder to decide what to name tokens
+    * It can make it harder to onboard new designers and developers, both on the design system team and on the products
 * General wayfinding
 
 # The proposal
