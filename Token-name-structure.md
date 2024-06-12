@@ -5,18 +5,22 @@ Token names are made up of parts. We have some documentation of the [basic categ
 As I have been auditing these name parts, I have found repeating trends that could be broken into more granular categories.
 
 * **Group or component**
-  * These are either globally shared or generic component parts, or specific components.
+  * These are either globally shared or generic component parts or specific components.
   * Examples:
-    * `field-edge-to-text-quiet`: `field` refers to the group. In this case it's a pseudo component; one that isn't a real component, but refers to a classification or type of component. 
-    * `side-label-character-count-to-field`: `side-label` refers to an general element in a component.
+    * `field-edge-to-text-quiet`: `field` refers to the group. In this case, it's a pseudo component that isn't a real component but refers to a classification or type of component. 
+    * `side-label-character-count-to-field`: `side-label` refers to a general element in a component.
     * `gray-50`: `gray` is a group of colors.  
     * `slider-handle-size-small`: `slider` is a component.
+* **Sub-element or component part**
+  * A term that describes a part of a component or sub-element.
+  * Examples:
+    * `checkbox-control-size-large`: `control` refers to the square part of a checkbox, with or without the indicator nested inside.
 * **Space between**
-  * This is a `from`-`to` notation that describes the space between component parts.
+  * This is a `from`-`to` notation that describes the space between component parts. This should be informed by a component's anatomy.
   * Examples:
     * `text-to-visual`: this whole token name is a space-between description; it describes the space between `text` and `visual`.
     * `breadcrumbs-start-edge-to-text`: `start-edge-to-text` describes the space from the `start-edge` (left in ltr and right in rtl) in the `breadcrumbs` component. 
-    * `table-row-top-to-text-small-compact`: `top-to-text` describes the space from the component `top` to the `text` sub element.
+    * `table-row-top-to-text-small-compact`: `top-to-text` describes the space from the component `top` to the `text` sub-element.
 * **Property**
   * The attribute of an element being defined by the token. These shouldn't be confused with component options.
   * Examples:
