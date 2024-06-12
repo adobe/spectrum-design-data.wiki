@@ -1,5 +1,0 @@
-Token Types:
-
-## Color
-
-## Dimension
