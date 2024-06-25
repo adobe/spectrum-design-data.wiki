@@ -44,3 +44,49 @@ As I have been auditing these name parts, I have found repeating trends that cou
     * `corner-radius-100`: `corner-radius` has a set of potential values. `100` implies `corner-radius-100` is larger than `corner-radius-75` and smaller than `corner-radius-200`.
     * `gray-50`: `50` describes the proximity to the base color for a color-set (e.g., white `#FFFFFF` for the `light` color theme and black `#000000` for the `dark` color theme.
 
+```mermaid
+---
+title: Spectrum Tokens Workflow
+config:
+  theme: base
+  themeVariables:
+    primaryColor: "#F8F8F8"
+    primaryTextColor: "#222222"
+    primaryBorderColor: "#B1B1B1"
+    lineColor: "#B1B1B1"
+---
+
+flowchart LR
+    group(Group or Component)
+    subElement(Sub-element or component part)
+    space(Space between)
+    property(Property)
+    options(Component options)
+    states(States)
+    index(Index)
+
+    subgraph context [Context]
+        group
+        subElement
+    end
+    subgraph commonUnit [Common Unit]
+        space
+        property
+    end
+    subgraph clarification [Clarification]
+        options
+        states
+        index
+    end
+    group ~~~ subElement ~~~ space ---|or| property ~~~ options ~~~ states ~~~ index
+
+linkStyle default stroke-width:1px
+classDef containerStyle rx:7,ry:7,stroke-width:0;
+classDef contextStyle fill:#68dea8;
+classDef commonUnitStyle fill:#ffbb62;
+classDef clarificationStyle fill:#dbbbfe;
+class context,commonUnit,clarification containerStyle
+class context contextStyle
+class commonUnit commonUnitStyle
+class clarification clarificationStyle
+```
