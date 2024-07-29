@@ -21,3 +21,7 @@ As an example, let's consider these tokens currently referenced in the S2 button
 <img width="806" alt="image" src="https://github.com/user-attachments/assets/dde887e6-cec8-4bbb-bdf0-6771676244ed">
 
 Instead of just having this relationship data between these tokens (e.g., component-height) and the component (button)
+
+### Anonymous tokens
+
+See [wiki page](https://github.com/adobe/spectrum-tokens/wiki/Anonymous-Design-Tokens)
