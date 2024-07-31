@@ -2,14 +2,14 @@
 
 Design tokens primarily use a name (often dash delimited strings) to provide context for the token usage (e.g., `slider-handle-border-width-down-small`). This approach has served us well until now, but it has some downsides.
 
-* Harder to validate
-* A string provides too much freedom
-  * Pros:
-    * It's allowed us to move quickly
-  * Cons:
-    * Can make it harder to decide what to name tokens
-    * It can make it harder to onboard new designers and developers, both on the design system team and on the products
-* General wayfinding
+- Harder to validate
+- A string provides too much freedom
+  - Pros:
+    - It's allowed us to move quickly
+  - Cons:
+    - Can make it harder to decide what to name tokens
+    - It can make it harder to onboard new designers and developers, both on the design system team and on the products
+- General wayfinding
 
 # The proposal
 
@@ -57,6 +57,6 @@ options:
 
 Missing parts:
 
-* Component Data:
-  * Component options
-  * Component parts (anatomy)
+- Component Data:
+  - Component options
+  - Component parts (anatomy)
