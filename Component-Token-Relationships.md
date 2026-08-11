@@ -41,4 +41,4 @@ Instead of just having this relationship data between these tokens (e.g., compon
 
 ### Anonymous tokens
 
-This solution would require larger changes to the data structure. It has been detailed out on the [Anonymous Design Tokens wiki page](https://github.com/adobe/spectrum-tokens/wiki/Anonymous-Design-Tokens).
+This solution would require larger changes to the data structure. It has been detailed out on the [Anonymous Design Tokens wiki page](https://github.com/adobe/spectrum-design-data/wiki/Anonymous-Design-Tokens).
